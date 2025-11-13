@@ -3,109 +3,168 @@
 /* Theme 1: Neon Waters (Default) */
 :root,
 [data-theme="neon-waters"] {
-  /* Dark Mode - Neon Waters */
-  --background: #050b14;
-  --background-secondary: #0a1220;
-  --foreground: #f0fdff;
-  --foreground-secondary: #d4f4f8;
+  /* Radius utilities */
+  --radius: 0.625rem;
+  
+  /* Core colors - Neon Waters */
+  --color-background: #050b14;
+  --color-background-secondary: #0a1220;
+  --color-foreground: #f0fdff;
+  --color-foreground-secondary: #d4f4f8;
   
   /* Accent colors - vibrant neon-inspired */
-  --accent-primary: #2dc882;
-  --accent-secondary: #a78bfa;
-  --accent-tertiary: #f472b6;
+  --color-accent-primary: #6366f1;
+  --color-accent-secondary: #a78bfa;
+  --color-accent-tertiary: #f472b6;
   
   /* Interactive states */
-  --accent-hover: #3ddc97;
-  --accent-active: #1ea55d;
+  --color-accent-hover: #818cf8;
+  --color-accent-active: #4f46e5;
   
   /* Borders and dividers */
-  --border: #0f2635;
-  --border-hover: #1a3a52;
+  --color-border: #0f2635;
+  --color-border-hover: #1a3a52;
   
   /* Surface colors */
-  --surface: #0d1821;
-  --surface-elevated: #152130;
+  --color-surface: #0d1821;
+  --color-surface-elevated: #152130;
   
   /* Text variations */
-  --text-muted: #94a3b8;
-  --text-subtle: #64748b;
+  --color-text-muted: #94a3b8;
+  --color-text-subtle: #64748b;
   
-  /* Gradient accent */
-  --gradient-start: #2dc882;
-  --gradient-middle: #a78bfa;
-  --gradient-end: #f472b6;
+  /* Gradient colors */
+  --color-gradient-start: #6366f1;
+  --color-gradient-middle: #a78bfa;
+  --color-gradient-end: #f472b6;
   
   /* Semantic colors */
-  --success: #1ea55d;
-  --warning: #fbbf24;
-  --error: #fb7185;
-  --info: #2dc882;
+  --color-success: #10b981;
+  --color-warning: #fbbf24;
+  --color-error: #fb7185;
+  --color-info: #6366f1;
 }
 
-/* Theme 5: Sunset Waves */
+/* Theme 2: Sunset Waves */
 [data-theme="sunset-waves"] {
-  /* Warm sunset colors over water */
-  --background: #1a0b2e;
-  --background-secondary: #2a1545;
-  --foreground: #fff5f7;
-  --foreground-secondary: #ffe3e8;
+  /* Radius utilities */
+  --radius: 0.625rem;
+  
+  /* Core colors - Sunset Waves */
+  --color-background: #1a0b2e;
+  --color-background-secondary: #2a1545;
+  --color-foreground: #fff5f7;
+  --color-foreground-secondary: #ffe3e8;
   
   /* Accent colors - sunset horizon */
-  --accent-primary: #ff6ec7;
-  --accent-secondary: #ff9a56;
-  --accent-tertiary: #7c3aed;
+  --color-accent-primary: #ff6ec7;
+  --color-accent-secondary: #ff9a56;
+  --color-accent-tertiary: #7c3aed;
   
   /* Interactive states */
-  --accent-hover: #ff8cd8;
-  --accent-active: #e55bb5;
+  --color-accent-hover: #ff8cd8;
+  --color-accent-active: #e55bb5;
   
   /* Borders and dividers */
-  --border: #2d1b4e;
-  --border-hover: #3d2b5e;
+  --color-border: #2d1b4e;
+  --color-border-hover: #3d2b5e;
   
   /* Surface colors */
-  --surface: #231240;
-  --surface-elevated: #331d5a;
+  --color-surface: #231240;
+  --color-surface-elevated: #331d5a;
   
   /* Text variations */
-  --text-muted: #d8b4fe;
-  --text-subtle: #c084fc;
+  --color-text-muted: #d8b4fe;
+  --color-text-subtle: #c084fc;
   
-  /* Gradient accent */
-  --gradient-start: #ff6ec7;
-  --gradient-middle: #ff9a56;
-  --gradient-end: #7c3aed;
+  /* Gradient colors */
+  --color-gradient-start: #ff6ec7;
+  --color-gradient-middle: #ff9a56;
+  --color-gradient-end: #7c3aed;
   
   /* Semantic colors */
-  --success: #a78bfa;
-  --warning: #fbbf24;
-  --error: #fb7185;
-  --info: #c084fc;
+  --color-success: #a78bfa;
+  --color-warning: #fbbf24;
+  --color-error: #fb7185;
+  --color-info: #c084fc;
 }
 
+/* Tailwind CSS & Shadcn Component Mappings */
 @theme inline {
-  --color-background: var(--background);
-  --color-background-secondary: var(--background-secondary);
-  --color-foreground: var(--foreground);
-  --color-foreground-secondary: var(--foreground-secondary);
-  --color-accent-primary: var(--accent-primary);
-  --color-accent-secondary: var(--accent-secondary);
-  --color-accent-tertiary: var(--accent-tertiary);
-  --color-accent-hover: var(--accent-hover);
-  --color-accent-active: var(--accent-active);
-  --color-border: var(--border);
-  --color-border-hover: var(--border-hover);
-  --color-surface: var(--surface);
-  --color-surface-elevated: var(--surface-elevated);
-  --color-text-muted: var(--text-muted);
-  --color-text-subtle: var(--text-subtle);
-  --color-gradient-start: var(--gradient-start);
-  --color-gradient-middle: var(--gradient-middle);
-  --color-gradient-end: var(--gradient-end);
-  --color-success: var(--success);
-  --color-warning: var(--warning);
-  --color-error: var(--error);
-  --color-info: var(--info);
+  /* Radius utilities */
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  
+  /* Core colors - Available as Tailwind utilities */
+  --color-background: var(--color-background);
+  --color-background-secondary: var(--color-background-secondary);
+  --color-foreground: var(--color-foreground);
+  --color-foreground-secondary: var(--color-foreground-secondary);
+  
+  /* Accent colors - Available as Tailwind utilities */
+  --color-accent-primary: var(--color-accent-primary);
+  --color-accent-secondary: var(--color-accent-secondary);
+  --color-accent-tertiary: var(--color-accent-tertiary);
+  --color-accent-hover: var(--color-accent-hover);
+  --color-accent-active: var(--color-accent-active);
+  
+  /* Borders and dividers */
+  --color-border: var(--color-border);
+  --color-border-hover: var(--color-border-hover);
+  
+  /* Surface colors */
+  --color-surface: var(--color-surface);
+  --color-surface-elevated: var(--color-surface-elevated);
+  
+  /* Text variations */
+  --color-text-muted: var(--color-text-muted);
+  --color-text-subtle: var(--color-text-subtle);
+  
+  /* Gradient colors */
+  --color-gradient-start: var(--color-gradient-start);
+  --color-gradient-middle: var(--color-gradient-middle);
+  --color-gradient-end: var(--color-gradient-end);
+  
+  /* Semantic colors */
+  --color-success: var(--color-success);
+  --color-warning: var(--color-warning);
+  --color-error: var(--color-error);
+  --color-info: var(--color-info);
+  
+  /* Shadcn component-specific mappings */
+  --color-card: var(--color-surface);
+  --color-card-foreground: var(--color-foreground);
+  --color-popover: var(--color-surface-elevated);
+  --color-popover-foreground: var(--color-foreground);
+  --color-primary: var(--color-accent-primary);
+  --color-primary-foreground: var(--color-foreground);
+  --color-secondary: var(--color-accent-secondary);
+  --color-secondary-foreground: var(--color-foreground);
+  --color-muted: var(--color-surface);
+  --color-muted-foreground: var(--color-text-muted);
+  --color-accent: var(--color-accent-primary);
+  --color-accent-foreground: var(--color-foreground);
+  --color-destructive: var(--color-error);
+  --color-destructive-foreground: var(--color-foreground);
+  --color-input: var(--color-border);
+  --color-ring: var(--color-accent-primary);
+  --color-chart-1: var(--color-accent-primary);
+  --color-chart-2: var(--color-accent-secondary);
+  --color-chart-3: var(--color-accent-tertiary);
+  --color-chart-4: var(--color-info);
+  --color-chart-5: var(--color-warning);
+  --color-sidebar: var(--color-surface);
+  --color-sidebar-foreground: var(--color-foreground);
+  --color-sidebar-primary: var(--color-accent-primary);
+  --color-sidebar-primary-foreground: var(--color-foreground);
+  --color-sidebar-accent: var(--color-accent-secondary);
+  --color-sidebar-accent-foreground: var(--color-foreground);
+  --color-sidebar-border: var(--color-border);
+  --color-sidebar-ring: var(--color-accent-primary);
+  
+  /* Font families */
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }

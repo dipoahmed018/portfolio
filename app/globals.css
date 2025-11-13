@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "../src/styles/theme.css";
+@import "tw-animate-css";
 
 /* Smooth transitions for theme switching */
 * {
@@ -10,8 +11,8 @@
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
+  background: var(--color-background);
+  color: var(--color-foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
 
@@ -19,9 +20,9 @@ body {
 .gradient-text {
   background: linear-gradient(
     135deg,
-    var(--gradient-start) 0%,
-    var(--gradient-middle) 50%,
-    var(--gradient-end) 100%
+    var(--color-gradient-start) 0%,
+    var(--color-gradient-middle) 50%,
+    var(--color-gradient-end) 100%
   );
   -webkit-background-clip: text;
   background-clip: text;
@@ -31,17 +32,17 @@ body {
 .gradient-bg {
   background: linear-gradient(
     135deg,
-    var(--gradient-start) 0%,
-    var(--gradient-middle) 50%,
-    var(--gradient-end) 100%
+    var(--color-gradient-start) 0%,
+    var(--color-gradient-middle) 50%,
+    var(--color-gradient-end) 100%
   );
 }
 
 .gradient-border {
   border: 2px solid transparent;
   background: 
-    linear-gradient(var(--background), var(--background)) padding-box,
-    linear-gradient(135deg, var(--gradient-start), var(--gradient-middle), var(--gradient-end)) border-box;
+    linear-gradient(var(--color-background), var(--color-background)) padding-box,
+    linear-gradient(135deg, var(--color-gradient-start), var(--color-gradient-middle), var(--color-gradient-end)) border-box;
 }
 
 /* Glass morphism effect - adapts to theme */
@@ -55,8 +56,8 @@ body {
 
 /* Enhanced glass for neon-waters theme */
 [data-theme="neon-waters"] .glass {
-  background: rgba(45, 200, 130, 0.08);
-  border: 1px solid rgba(45, 200, 130, 0.15);
+  background: rgba(99, 102, 241, 0.08);
+  border: 1px solid rgba(99, 102, 241, 0.15);
 }
 
 /* Enhanced glass for sunset-waves theme */
@@ -75,11 +76,12 @@ body {
 }
 
 [data-theme="neon-waters"] .glass-strong {
-  background: rgba(45, 200, 130, 0.12);
-  border: 1px solid rgba(45, 200, 130, 0.25);
+  background: rgba(99, 102, 241, 0.12);
+  border: 1px solid rgba(99, 102, 241, 0.25);
 }
 
 [data-theme="sunset-waves"] .glass-strong {
   background: rgba(255, 110, 199, 0.12);
   border: 1px solid rgba(255, 110, 199, 0.25);
 }
+
