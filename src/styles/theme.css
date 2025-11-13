@@ -1,0 +1,111 @@
+/* Multiple Watery Themes - Color Variables */
+
+/* Theme 1: Neon Waters (Default) */
+:root,
+[data-theme="neon-waters"] {
+  /* Dark Mode - Neon Waters */
+  --background: #050b14;
+  --background-secondary: #0a1220;
+  --foreground: #f0fdff;
+  --foreground-secondary: #d4f4f8;
+  
+  /* Accent colors - vibrant neon-inspired */
+  --accent-primary: #2dc882;
+  --accent-secondary: #a78bfa;
+  --accent-tertiary: #f472b6;
+  
+  /* Interactive states */
+  --accent-hover: #3ddc97;
+  --accent-active: #1ea55d;
+  
+  /* Borders and dividers */
+  --border: #0f2635;
+  --border-hover: #1a3a52;
+  
+  /* Surface colors */
+  --surface: #0d1821;
+  --surface-elevated: #152130;
+  
+  /* Text variations */
+  --text-muted: #94a3b8;
+  --text-subtle: #64748b;
+  
+  /* Gradient accent */
+  --gradient-start: #2dc882;
+  --gradient-middle: #a78bfa;
+  --gradient-end: #f472b6;
+  
+  /* Semantic colors */
+  --success: #1ea55d;
+  --warning: #fbbf24;
+  --error: #fb7185;
+  --info: #2dc882;
+}
+
+/* Theme 5: Sunset Waves */
+[data-theme="sunset-waves"] {
+  /* Warm sunset colors over water */
+  --background: #1a0b2e;
+  --background-secondary: #2a1545;
+  --foreground: #fff5f7;
+  --foreground-secondary: #ffe3e8;
+  
+  /* Accent colors - sunset horizon */
+  --accent-primary: #ff6ec7;
+  --accent-secondary: #ff9a56;
+  --accent-tertiary: #7c3aed;
+  
+  /* Interactive states */
+  --accent-hover: #ff8cd8;
+  --accent-active: #e55bb5;
+  
+  /* Borders and dividers */
+  --border: #2d1b4e;
+  --border-hover: #3d2b5e;
+  
+  /* Surface colors */
+  --surface: #231240;
+  --surface-elevated: #331d5a;
+  
+  /* Text variations */
+  --text-muted: #d8b4fe;
+  --text-subtle: #c084fc;
+  
+  /* Gradient accent */
+  --gradient-start: #ff6ec7;
+  --gradient-middle: #ff9a56;
+  --gradient-end: #7c3aed;
+  
+  /* Semantic colors */
+  --success: #a78bfa;
+  --warning: #fbbf24;
+  --error: #fb7185;
+  --info: #c084fc;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-background-secondary: var(--background-secondary);
+  --color-foreground: var(--foreground);
+  --color-foreground-secondary: var(--foreground-secondary);
+  --color-accent-primary: var(--accent-primary);
+  --color-accent-secondary: var(--accent-secondary);
+  --color-accent-tertiary: var(--accent-tertiary);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-active: var(--accent-active);
+  --color-border: var(--border);
+  --color-border-hover: var(--border-hover);
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-text-muted: var(--text-muted);
+  --color-text-subtle: var(--text-subtle);
+  --color-gradient-start: var(--gradient-start);
+  --color-gradient-middle: var(--gradient-middle);
+  --color-gradient-end: var(--gradient-end);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-error: var(--error);
+  --color-info: var(--info);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}

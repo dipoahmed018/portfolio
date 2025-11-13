@@ -1,0 +1,85 @@
+@import "tailwindcss";
+@import "../src/styles/theme.css";
+
+/* Smooth transitions for theme switching */
+* {
+  transition: background-color 0.3s ease, 
+              color 0.3s ease, 
+              border-color 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Modern gradient utilities */
+.gradient-text {
+  background: linear-gradient(
+    135deg,
+    var(--gradient-start) 0%,
+    var(--gradient-middle) 50%,
+    var(--gradient-end) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-bg {
+  background: linear-gradient(
+    135deg,
+    var(--gradient-start) 0%,
+    var(--gradient-middle) 50%,
+    var(--gradient-end) 100%
+  );
+}
+
+.gradient-border {
+  border: 2px solid transparent;
+  background: 
+    linear-gradient(var(--background), var(--background)) padding-box,
+    linear-gradient(135deg, var(--gradient-start), var(--gradient-middle), var(--gradient-end)) border-box;
+}
+
+/* Glass morphism effect - adapts to theme */
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px) saturate(180%);
+  -webkit-backdrop-filter: blur(12px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+/* Enhanced glass for neon-waters theme */
+[data-theme="neon-waters"] .glass {
+  background: rgba(45, 200, 130, 0.08);
+  border: 1px solid rgba(45, 200, 130, 0.15);
+}
+
+/* Enhanced glass for sunset-waves theme */
+[data-theme="sunset-waves"] .glass {
+  background: rgba(255, 110, 199, 0.08);
+  border: 1px solid rgba(255, 110, 199, 0.15);
+}
+
+/* Glass with stronger effect */
+.glass-strong {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(16px) saturate(200%);
+  -webkit-backdrop-filter: blur(16px) saturate(200%);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+}
+
+[data-theme="neon-waters"] .glass-strong {
+  background: rgba(45, 200, 130, 0.12);
+  border: 1px solid rgba(45, 200, 130, 0.25);
+}
+
+[data-theme="sunset-waves"] .glass-strong {
+  background: rgba(255, 110, 199, 0.12);
+  border: 1px solid rgba(255, 110, 199, 0.25);
+}
